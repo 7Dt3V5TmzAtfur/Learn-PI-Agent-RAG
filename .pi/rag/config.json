@@ -1,0 +1,13 @@
+{
+  "ragEnabled": true,
+  "ragTopK": 5,
+  "ragScoreThreshold": 0.1,
+  "ragAlpha": 0.65,
+  "ragStaleCheckMinutes": 60,
+  "extraExtensions": [],
+  "excludeExtensions": [],
+  "trackedPaths": [
+    "C:\\Users\\x\\Downloads\\pi-test\\docs"
+  ],
+  "excludePatterns": ["*学习教程*"]
+}

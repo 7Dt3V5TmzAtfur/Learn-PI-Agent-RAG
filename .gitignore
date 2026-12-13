@@ -1,0 +1,39 @@
+# ---- 本地依赖与安装目录（可重装重建，不入库）----
+.pi/npm/
+
+# ---- 索引数据库（由 /rag index、/rag rebuild 生成，不入库）----
+.pi/rag/*.db
+.pi/rag/*.db-wal
+.pi/rag/*.db-shm
+
+# 说明：以下配置需保留在版本库中，故不做忽略
+#   .pi/settings.json
+#   .pi/rag/config.json
+
+# ---- Node 依赖 ----
+node_modules/
+
+# ---- 日志与备份产物 ----
+*.log
+*.bak
+*.bak.*
+backup*
+temp/
+temp_*/
+tmp/
+.verify-mod/
+
+# ---- 调试/中间输出 ----
+*.tmp
+*.orig
+*.rej
+st*.txt
+sr*.txt
+reindex*.txt
+
+# ---- 系统与编辑器杂项 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
